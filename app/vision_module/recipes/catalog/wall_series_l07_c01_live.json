@@ -1,0 +1,11 @@
+{
+  "schema_version": "vision-recipe-v1",
+  "recipe_id": "wall_series_l07_c01_live",
+  "plugin_name": "droplet_connected_components",
+  "runtime_mode": "live",
+  "execution_mode": "direct",
+  "manifest": "cartridges/traditional/connected_components/manifest.json",
+  "parameter_profile": "cartridges/traditional/connected_components/parameter_profiles/wall_near_wall_v1.json",
+  "filter_profile": "postprocessing/profiles/processed_series_l07_c01_guard_v1.json",
+  "tracking_profile": "tracking/profiles/processed_series_l07_c01_tracking_v1.json"
+}

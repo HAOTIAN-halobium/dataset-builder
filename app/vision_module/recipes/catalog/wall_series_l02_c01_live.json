@@ -1,0 +1,11 @@
+{
+  "schema_version": "vision-recipe-v1",
+  "recipe_id": "wall_series_l02_c01_live",
+  "plugin_name": "legacy_beta",
+  "runtime_mode": "live",
+  "execution_mode": "direct",
+  "manifest": "cartridges/legacy_watershed/manifest.json",
+  "parameter_profile": "cartridges/legacy_watershed/parameter_profiles/wall_near_wall_v1.json",
+  "filter_profile": "postprocessing/profiles/processed_series_l02_c01_guard_v1.json",
+  "tracking_profile": "tracking/profiles/processed_series_l02_c01_tracking_v1.json"
+}

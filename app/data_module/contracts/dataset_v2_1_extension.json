@@ -1,0 +1,32 @@
+{
+  "contract_id": "dataset_builder.measurement_dataset_v2_1_extension",
+  "schema_version": "2.1.0",
+  "extends": "2.0.0",
+  "status": "active_append_only",
+  "fields": {
+    "droplet_generation_state_sequence": {"type": "string", "nullable": true, "source": "operator-confirmed runtime epochs"},
+    "vision_recipe_sequence": {"type": "string", "nullable": true, "source": "runtime recipe epochs"},
+    "vision_epoch_trace_ref": {"type": "string", "nullable": true, "source": "point-owned JSONL"},
+    "measurement_availability": {"type": "string", "nullable": false, "source": "point completion policy"},
+    "droplet_generation_state_label": {"type": "string", "nullable": false, "source": "active operator-confirmed epoch"},
+    "vision_recipe_id": {"type": "string", "nullable": true, "source": "active acquisition recipe"},
+    "vision_epoch_id": {"type": "string", "nullable": false, "source": "point-local vision epoch"},
+    "interruption_reason": {"type": "string", "nullable": true, "source": "operator or runtime interruption evidence"},
+    "steady_state_outcome": {"type": "string", "nullable": false, "source": "steady-state cartridge and offline operator review"},
+    "formal_measurement_policy": {"type": "string", "nullable": true, "source": "measurement-window runtime"},
+    "formal_measurement_start_drop_index": {"type": "integer", "nullable": true, "source": "measurement-window runtime"},
+    "formal_measurement_end_drop_index": {"type": "integer", "nullable": true, "source": "measurement-window runtime"},
+    "formal_measurement_count": {"type": "integer", "nullable": false, "source": "measurement-window runtime"},
+    "bbox_x_px": {"type": "integer", "nullable": true, "source": "selected representative observation"},
+    "bbox_y_px": {"type": "integer", "nullable": true, "source": "selected representative observation"},
+    "bbox_width_px": {"type": "integer", "nullable": true, "source": "selected representative observation"},
+    "bbox_height_px": {"type": "integer", "nullable": true, "source": "selected representative observation"},
+    "measurement_observation_ref": {"type": "string", "nullable": true, "source": "optional point-owned diagnostic JSONL"},
+    "representative_measurement_policy": {"type": "string", "nullable": true, "source": "counted droplet measurement provenance"}
+  },
+  "asset_extensions": {
+    "dataset_index": ["droplet_generation_state_sequence", "vision_recipe_sequence", "vision_epoch_trace_ref", "measurement_availability", "interruption_reason", "steady_state_outcome"],
+    "point_metadata": ["droplet_generation_state_sequence", "vision_recipe_sequence", "vision_epoch_trace_ref", "measurement_availability", "steady_state_outcome", "formal_measurement_policy", "formal_measurement_start_drop_index", "formal_measurement_end_drop_index", "formal_measurement_count", "measurement_observation_ref", "representative_measurement_policy"],
+    "droplets": ["droplet_generation_state_label", "vision_recipe_id", "vision_epoch_id", "bbox_x_px", "bbox_y_px", "bbox_width_px", "bbox_height_px"]
+  }
+}

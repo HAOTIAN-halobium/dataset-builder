@@ -1,0 +1,11 @@
+{
+  "schema_version": "vision-recipe-v1",
+  "recipe_id": "droplet_distance_watershed",
+  "plugin_name": "droplet_distance_watershed",
+  "runtime_mode": "live",
+  "execution_mode": "direct",
+  "manifest": "cartridges/traditional/distance_watershed/manifest.json",
+  "parameter_profile": "cartridges/traditional/distance_watershed/parameter_profiles/default_current_v1.json",
+  "filter_profile": "postprocessing/profiles/pass_through_v1.json",
+  "tracking_profile": "tracking/profiles/shared_gate_0p3_age_20_v1.json"
+}

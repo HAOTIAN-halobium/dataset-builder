@@ -1,0 +1,15 @@
+{
+  "schema_version": "vision-filter-profile-v1",
+  "profile_id": "legacy_stable_current_v1",
+  "profile_kind": "filter",
+  "values": {
+    "policy_variant": "stable",
+    "min_solidity": 0.50,
+    "min_extent": 0.40,
+    "min_minor_ratio": 0.15,
+    "calibrated_max_minor_ratio": 1.20,
+    "uncalibrated_max_minor_ratio": 10.0,
+    "sphere_tag_max_aspect": 1.2,
+    "squeezed_tag_max_aspect": 2.0
+  }
+}

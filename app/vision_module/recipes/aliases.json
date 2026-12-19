@@ -1,0 +1,33 @@
+{
+  "schema_version": "vision-recipe-aliases-v1",
+  "aliases": {
+    "droplet_adaptive_otsu_contour": "droplet_adaptive_otsu_contour",
+    "droplet_adaptive_otsu_contour_offline_replay": "droplet_adaptive_otsu_contour_offline_replay",
+    "droplet_canny_sobel_ellipse": "droplet_canny_sobel_ellipse",
+    "droplet_canny_sobel_ellipse_offline_replay": "droplet_canny_sobel_ellipse_offline_replay",
+    "droplet_connected_components": "droplet_connected_components",
+    "droplet_connected_components_offline_replay": "droplet_connected_components_offline_replay",
+    "droplet_distance_watershed": "droplet_distance_watershed",
+    "droplet_distance_watershed_offline_replay": "droplet_distance_watershed_offline_replay",
+    "droplet_hough_circle": "droplet_hough_circle",
+    "droplet_hough_circle_offline_replay": "droplet_hough_circle_offline_replay",
+    "legacy_beta": "legacy_beta",
+    "legacy_beta_offline_replay": "legacy_beta_offline_replay",
+    "legacy_offline_beta": "legacy_offline_beta",
+    "legacy_offline_stable": "legacy_offline_stable",
+    "legacy_stable": "legacy_stable",
+    "legacy_stable_offline_replay": "legacy_stable_offline_replay",
+    "processed_series_l01_c01_offline_replay": "processed_series_l01_c01_offline_replay",
+    "processed_series_l03_c03_offline_replay": "processed_series_l03_c03_offline_replay",
+    "standard_series_l01_c01_live": "standard_series_l01_c01_live",
+    "standard_series_l03_c03_live": "standard_series_l03_c03_live",
+    "wall_series_l02_c01_live": "wall_series_l02_c01_live",
+    "wall_series_l02_c01_offline_replay": "wall_series_l02_c01_offline_replay",
+    "wall_series_l07_c01_live": "wall_series_l07_c01_live",
+    "wall_series_l07_c01_offline_replay": "wall_series_l07_c01_offline_replay",
+    "contour_r4_quality_sup_l04_c03_live": "contour_r4_quality_sup_l04_c03_live",
+    "contour_r4_quality_sup_l04_c03_offline_replay": "contour_r4_quality_sup_l04_c03_offline_replay",
+    "hough_standard_live": "hough_standard_live",
+    "hough_standard_offline_replay": "hough_standard_offline_replay"
+  }
+}

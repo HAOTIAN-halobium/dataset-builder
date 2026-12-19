@@ -1,0 +1,9 @@
+{
+  "schema_version": "vision-filter-profile-v1",
+  "profile_id": "pass_through_v1",
+  "profile_kind": "filter",
+  "values": {
+    "pipeline": "pass_through",
+    "behavior_change_authorized": false
+  }
+}

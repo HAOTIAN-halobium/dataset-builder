@@ -1,0 +1,12 @@
+{
+  "schema_version": "vision-parameter-profile-v1",
+  "profile_id": "legacy_watershed.legacy_stable.current_v1",
+  "profile_kind": "parameter",
+  "values": {
+    "analysis_roi_enabled": true,
+    "analysis_roi_exit_margin_ratio": 0.05,
+    "analysis_roi_junction_exclusion_ratio": 0.2,
+    "analysis_roi_profile_name": "legacy_main_channel_guard",
+    "min_area": 300
+  }
+}

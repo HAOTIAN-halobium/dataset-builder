@@ -1,0 +1,14 @@
+{
+  "contract_id": "dataset_builder.measurement_dataset_v2_2_extension",
+  "schema_version": "2.2.0",
+  "extends": "2.1.0",
+  "status": "active_append_only",
+  "fields": {
+    "offline_supplemented": {"type": "boolean", "nullable": false, "source": "explicit offline supplement lineage"},
+    "offline_supplement_path": {"type": "string", "nullable": true, "source": "operator-approved offline supplement bundle path"}
+  },
+  "asset_extensions": {
+    "dataset_index": ["offline_supplemented", "offline_supplement_path"],
+    "point_metadata": ["offline_supplemented", "offline_supplement_path"]
+  }
+}

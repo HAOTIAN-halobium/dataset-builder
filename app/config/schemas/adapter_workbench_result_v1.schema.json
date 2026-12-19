@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "dataset-builder-adapter-workbench-result-v1",
+  "title": "Dataset Builder Adapter Workbench Result",
+  "type": "object",
+  "required": ["schema_version", "operation", "adapter_id"],
+  "properties": {
+    "schema_version": {"const": "dataset-builder-adapter-workbench-result-v1"},
+    "operation": {"type": "string"},
+    "adapter_id": {"type": "string"},
+    "hil_confirmed": {"type": "boolean"},
+    "unknowns": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": true
+}

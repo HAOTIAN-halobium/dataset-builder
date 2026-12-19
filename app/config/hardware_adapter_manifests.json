@@ -1,0 +1,156 @@
+{
+  "schema_version": "dataset-builder-hardware-adapter-catalog-v1",
+  "adapters": [
+    {
+      "schema_version": "dataset-builder-hardware-adapter-v1",
+      "adapter_id": "synthetic",
+      "adapter_version": "1",
+      "device_class": "camera",
+      "display_name": "Synthetic camera · offline",
+      "aliases": [],
+      "installation": {
+        "component_path_kind": "none",
+        "required_names": [],
+        "path_hint": ""
+      },
+      "factory": {
+        "module": "runtime_module.simulation",
+        "callable": "create_synthetic"
+      },
+      "source_references": [
+        "runtime_module/simulation.py"
+      ]
+    },
+    {
+      "schema_version": "dataset-builder-hardware-adapter-v1",
+      "adapter_id": "simulated_pressure",
+      "adapter_version": "1",
+      "device_class": "pressure_controller",
+      "display_name": "Simulated pressure controller",
+      "aliases": [
+        "simulated"
+      ],
+      "installation": {
+        "component_path_kind": "none",
+        "required_names": [],
+        "path_hint": ""
+      },
+      "factory": {
+        "module": "runtime_module.simulation",
+        "callable": "create_simulated_pressure",
+        "config_keys": {
+          "smoothness": "PUMP_SMOOTHNESS",
+          "total_hardware_channels": "SIMULATED_PUMP_CHANNEL_COUNT",
+          "pressure_range_mbar": "SIMULATED_PUMP_PRESSURE_RANGE_MBAR"
+        },
+        "config_defaults": {
+          "smoothness": 15,
+          "total_hardware_channels": 4,
+          "pressure_range_mbar": [
+            0.0,
+            1000.0
+          ]
+        }
+      },
+      "capability_evidence": {
+        "origin": "offline_snapshot",
+        "observed_at_utc": "2026-08-31T00:00:00Z",
+        "evidence_reference": "Built-in deterministic simulated_pressure fixture declaration; no hardware was discovered or opened.",
+        "device_descriptor": {
+          "backend_id": "simulated_pressure",
+          "device_class": "pressure_controller",
+          "vendor": "Dataset Builder",
+          "model": "Deterministic simulated pressure controller",
+          "device_id": "simulated-pressure-0",
+          "adapter_version": "project-current",
+          "transport": "in_memory",
+          "lifecycle_state": "discovered",
+          "runtime_available": true,
+          "capabilities": [
+            {
+              "canonical_key": "pressure.setpoint",
+              "value_kind": "float",
+              "available": true,
+              "readable": true,
+              "writable": true,
+              "apply_stage": "runtime",
+              "unit": "mbar",
+              "minimum": 0.0,
+              "maximum": 1000.0,
+              "step": 0.1,
+              "constraint_provenance": "existing simulated_pressure config default",
+              "choices": [],
+              "applied_value_reported": true,
+              "readback_supported": true,
+              "has_default": true,
+              "default_value": 0.0,
+              "default_provenance": "deterministic simulated controller initialization",
+              "dependencies": [],
+              "conflicts": [],
+              "disabled_reason": null,
+              "vendor_key": "simulated_pressure",
+              "extensions": []
+            }
+          ],
+          "contract_version": "1.0",
+          "serial_number": null,
+          "unavailable_reason": null,
+          "extensions": []
+        },
+        "pump_channels": [
+          {
+            "channel_id": "physical_0",
+            "controller_id": "simulated-pressure-0",
+            "display_name": "Simulated channel 0",
+            "physical_index": 0,
+            "supported_units": [
+              "mbar"
+            ],
+            "setpoint_capability_key": "pressure.setpoint",
+            "actual_readback_capability_key": "pressure.setpoint",
+            "extensions": []
+          },
+          {
+            "channel_id": "physical_1",
+            "controller_id": "simulated-pressure-0",
+            "display_name": "Simulated channel 1",
+            "physical_index": 1,
+            "supported_units": [
+              "mbar"
+            ],
+            "setpoint_capability_key": "pressure.setpoint",
+            "actual_readback_capability_key": "pressure.setpoint",
+            "extensions": []
+          },
+          {
+            "channel_id": "physical_2",
+            "controller_id": "simulated-pressure-0",
+            "display_name": "Simulated channel 2",
+            "physical_index": 2,
+            "supported_units": [
+              "mbar"
+            ],
+            "setpoint_capability_key": "pressure.setpoint",
+            "actual_readback_capability_key": "pressure.setpoint",
+            "extensions": []
+          },
+          {
+            "channel_id": "physical_3",
+            "controller_id": "simulated-pressure-0",
+            "display_name": "Simulated channel 3",
+            "physical_index": 3,
+            "supported_units": [
+              "mbar"
+            ],
+            "setpoint_capability_key": "pressure.setpoint",
+            "actual_readback_capability_key": "pressure.setpoint",
+            "extensions": []
+          }
+        ]
+      },
+      "source_references": [
+        "runtime_module/simulation.py"
+      ]
+    }
+  ]
+}

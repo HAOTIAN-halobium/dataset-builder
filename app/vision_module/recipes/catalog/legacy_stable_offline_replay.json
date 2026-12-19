@@ -1,0 +1,11 @@
+{
+  "schema_version": "vision-recipe-v1",
+  "recipe_id": "legacy_stable_offline_replay",
+  "plugin_name": "legacy_stable_offline_replay",
+  "runtime_mode": "offline",
+  "execution_mode": "live_frame_replay",
+  "manifest": "cartridges/legacy_watershed/manifest.json",
+  "parameter_profile": "cartridges/legacy_watershed/parameter_profiles/legacy_stable_current_v1.json",
+  "filter_profile": "postprocessing/profiles/legacy_stable_current_v1.json",
+  "tracking_profile": "tracking/profiles/shared_gate_0p3_age_20_v1.json"
+}

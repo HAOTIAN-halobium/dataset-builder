@@ -1,0 +1,11 @@
+{
+  "schema_version": "vision-recipe-v1",
+  "recipe_id": "wall_series_l07_c01_offline_replay",
+  "plugin_name": "wall_series_l07_c01_offline_replay",
+  "runtime_mode": "offline",
+  "execution_mode": "live_frame_replay",
+  "manifest": "cartridges/traditional/connected_components/manifest.json",
+  "parameter_profile": "cartridges/traditional/connected_components/parameter_profiles/wall_near_wall_v1.json",
+  "filter_profile": "postprocessing/profiles/processed_series_l07_c01_guard_v1.json",
+  "tracking_profile": "tracking/profiles/processed_series_l07_c01_tracking_v1.json"
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": "vision-cartridge-manifest-v1",
+  "manifest_id": "legacy_watershed",
+  "implementation": "vision_module.cartridges.legacy_watershed.implementation:LegacyWatershedCartridge",
+  "supported_modes": [
+    "live",
+    "offline"
+  ],
+  "output_contract": "VisionResult/v1",
+  "recipe_behavior_policy": "preserve_current",
+  "owned_algorithm": true,
+  "unsupported_state_ids": [
+    "plug_unspecified",
+    "slightly_elongated_plug",
+    "moderately_elongated_plug",
+    "severely_elongated_plug"
+  ],
+  "unsupported_state_evidence": "Operator-declared current cartridge limitation, 2026-10-04; not a morphology classifier."
+}

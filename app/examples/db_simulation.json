@@ -1,0 +1,74 @@
+{
+  "schema_version": 3,
+  "plan_id": "db_simulation_only",
+  "basis_oil_mbar": 0.0,
+  "basis_water_mbar": 0.0,
+  "auto_advance_enabled": false,
+  "created_at": "2026-09-04T11:44:34",
+  "steps": [
+    {
+      "step_id": "engineering_60_60_5s",
+      "mode": "custom",
+      "target_oil_mbar": 60.0,
+      "target_water_mbar": 60.0,
+      "basis_oil_mbar": 0.0,
+      "basis_water_mbar": 0.0,
+      "group_id": null,
+      "locked_group": false,
+      "requires_operator_confirmation": true,
+      "completion_policy": "fixed_duration",
+      "condition_duration_sec": 5.0,
+      "step_purpose": "conditioning",
+      "acquisition_policy": "evidence_only",
+      "status": "pending",
+      "regime_code": "",
+      "note": "NON-SCIENTIFIC ENGINEERING E2E TEST",
+      "created_at": "2026-09-04T11:44:34",
+      "metadata": {
+        "pressure_targets_mbar": {
+          "oil": 60.0,
+          "water": 60.0
+        },
+        "pressure_plan_node_id": "engineering_60_60_5s",
+        "pressure_plan_node_title": "Engineering 60/60 mbar - 5 s",
+        "pressure_plan_next_node_id": null
+      }
+    }
+  ],
+  "metadata": {
+    "purpose": "Simulation only",
+    "physical_mapping_policy": "runtime_prepare_only",
+    "pressure_channel_configuration": {
+      "version": 1,
+      "profile_name": "Oil / Water",
+      "channels": [
+        {
+          "channel_id": "oil",
+          "display_name": "Oil",
+          "color": "#e6a24d",
+          "runtime_role": "oil"
+        },
+        {
+          "channel_id": "water",
+          "display_name": "Water",
+          "color": "#55bfe7",
+          "runtime_role": "water"
+        }
+      ]
+    },
+    "pressure_basis_mbar": {
+      "oil": 0.0,
+      "water": 0.0
+    },
+    "pressure_workflow_studio": {
+      "version": 1,
+      "phase_locks": {},
+      "groups": []
+    },
+    "builder": "pressure_workflow_studio",
+    "pressure_plan_compiler_version": 1,
+    "pressure_plan_title": "NON-SCIENTIFIC ENGINEERING E2E TEST - 60/60 mbar - 5 s",
+    "expected_outlet_semantics": "observation_metadata_only",
+    "canonical_plan_sha256": "45fe325d73375f40a90f7e2c584ee2215a05f399509e191eccf0179a275a927f"
+  }
+}

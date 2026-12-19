@@ -1,0 +1,21 @@
+{
+  "schema_version": "vision-filter-profile-v1",
+  "profile_id": "contour_r3_quality_l04_guard_v1",
+  "profile_kind": "filter",
+  "values": {
+    "pipeline": "physical_guard_v1",
+    "behavior_change_authorized": true,
+    "require_channel_valid_hint": true,
+    "max_aspect_ratio": 1.6,
+    "require_hough_outer_evidence": true,
+    "require_hough_outer_orientation": true,
+    "min_hough_outer_valid_samples_per_side": 6,
+    "min_hough_outer_side_support_ratio": 0.25,
+    "min_hough_outer_bilateral_polarity_score": 1.5,
+    "suppress_duplicates": true,
+    "duplicate_iou_threshold": 0.55,
+    "duplicate_containment_threshold": 0.80,
+    "duplicate_center_distance_ratio": 0.22,
+    "duplicate_selection_mode": "hough_outer_evidence"
+  }
+}

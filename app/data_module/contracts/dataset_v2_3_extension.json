@@ -1,0 +1,17 @@
+{
+  "contract_id": "dataset_builder.measurement_dataset_v2_3_extension",
+  "schema_version": "2.3.0",
+  "extends": "2.2.0",
+  "status": "active_append_only",
+  "fields": {
+    "steady_state_trigger_source": {
+      "type": "string",
+      "nullable": false,
+      "source": "live/offline steady-state runtime; orthogonal to terminal outcome"
+    }
+  },
+  "asset_extensions": {
+    "dataset_index": ["steady_state_trigger_source"],
+    "point_metadata": ["steady_state_trigger_source"]
+  }
+}

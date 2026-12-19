@@ -1,0 +1,11 @@
+{
+  "schema_version": "vision-recipe-v1",
+  "recipe_id": "contour_r4_quality_sup_l04_c03_live",
+  "plugin_name": "droplet_hough_circle",
+  "runtime_mode": "live",
+  "execution_mode": "direct",
+  "manifest": "cartridges/traditional/hough_circle/manifest.json",
+  "parameter_profile": "cartridges/traditional/hough_circle/parameter_profiles/contour_r3_outer_evidence_v1.json",
+  "filter_profile": "postprocessing/profiles/contour_r3_quality_l04_guard_v1.json",
+  "tracking_profile": "tracking/profiles/contour_r4_identity_stable_tracking_v1.json"
+}

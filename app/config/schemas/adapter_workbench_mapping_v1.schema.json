@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "dataset-builder-adapter-mapping-v1",
+  "title": "Dataset Builder Adapter Workbench Mapping",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "adapter_id",
+    "device_class",
+    "component_module",
+    "installation",
+    "symbols",
+    "evidence"
+  ],
+  "properties": {
+    "schema_version": {"const": "dataset-builder-adapter-mapping-v1"},
+    "adapter_id": {"type": "string", "pattern": "^[a-z][a-z0-9_]{2,63}$"},
+    "device_class": {"enum": ["camera", "pressure_controller"]},
+    "component_module": {
+      "type": "string",
+      "pattern": "^[A-Za-z_][A-Za-z0-9_]*(\\.[A-Za-z_][A-Za-z0-9_]*)*$"
+    },
+    "installation": {
+      "type": "object",
+      "required": ["component_path_kind", "required_names"],
+      "properties": {
+        "component_path_kind": {"enum": ["none", "file", "directory"]},
+        "required_names": {"type": "array", "items": {"type": "string"}},
+        "config_key": {"type": "string"},
+        "path_hint": {"type": "string"}
+      },
+      "additionalProperties": false
+    },
+    "symbols": {"type": "object"},
+    "component_version": {"type": "string"},
+    "source_reference": {"type": "string"},
+    "semantic_references": {"type": "object", "additionalProperties": {"type": "string"}},
+    "calls": {
+      "description": "Optional explicit pressure COMPONENT invocation recipes. Omission retains the normalized legacy binding contract.",
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["args", "result", "reference"],
+        "properties": {
+          "args": {"type": "array", "items": {"enum": ["handle", "channel", "value", "unit"]}},
+          "kwargs": {"type": "object", "additionalProperties": {"type": ["string", "number", "boolean", "null"]}},
+          "result": {"enum": ["value", "status_zero", "status_value", "truthy", "none_is_success"]},
+          "reference": {"type": "string", "minLength": 1}
+        },
+        "additionalProperties": false
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "required": ["level", "reference"],
+      "properties": {
+        "level": {
+          "enum": ["declared", "static_observed", "contract_tested", "hil_confirmed"]
+        },
+        "reference": {"type": "string", "minLength": 1}
+      },
+      "additionalProperties": true
+    },
+    "channels": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "required": [
+          "physical_index",
+          "unit",
+          "minimum",
+          "maximum",
+          "evidence_reference"
+        ]
+      }
+    }
+  },
+  "additionalProperties": true
+}

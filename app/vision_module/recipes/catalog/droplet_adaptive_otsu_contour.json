@@ -1,0 +1,11 @@
+{
+  "schema_version": "vision-recipe-v1",
+  "recipe_id": "droplet_adaptive_otsu_contour",
+  "plugin_name": "droplet_adaptive_otsu_contour",
+  "runtime_mode": "live",
+  "execution_mode": "direct",
+  "manifest": "cartridges/traditional/adaptive_otsu_contour/manifest.json",
+  "parameter_profile": "cartridges/traditional/adaptive_otsu_contour/parameter_profiles/default_current_v1.json",
+  "filter_profile": "postprocessing/profiles/pass_through_v1.json",
+  "tracking_profile": "tracking/profiles/shared_gate_0p3_age_20_v1.json"
+}

@@ -1,0 +1,11 @@
+{
+  "schema_version": "vision-recipe-v1",
+  "recipe_id": "droplet_hough_circle_offline_replay",
+  "plugin_name": "droplet_hough_circle_offline_replay",
+  "runtime_mode": "offline",
+  "execution_mode": "live_frame_replay",
+  "manifest": "cartridges/traditional/hough_circle/manifest.json",
+  "parameter_profile": "cartridges/traditional/hough_circle/parameter_profiles/default_current_v1.json",
+  "filter_profile": "postprocessing/profiles/pass_through_v1.json",
+  "tracking_profile": "tracking/profiles/shared_gate_0p3_age_20_v1.json"
+}

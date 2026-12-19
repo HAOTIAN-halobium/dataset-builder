@@ -1,0 +1,27 @@
+{
+  "schema_version": "vision-parameter-profile-v1",
+  "profile_id": "hough_circle.contour_r3_outer_evidence_v1",
+  "profile_kind": "parameter",
+  "values": {
+    "blur_ksize": 5,
+    "dp": 1.2,
+    "max_radius_px": 100,
+    "min_dist_ratio": 0.6,
+    "min_radius_px": 5,
+    "param1": 100,
+    "param2": 50,
+    "process_scale": 1,
+    "use_clahe": true,
+    "analysis_roi_enabled": true,
+    "analysis_roi_exit_margin_ratio": 0.01953125,
+    "analysis_roi_junction_exclusion_ratio": 0.33203125,
+    "analysis_roi_profile_name": "fixed_analysis_roi_x20_x684",
+    "hough_outer_evidence_enabled": true,
+    "hough_outer_evidence_angular_samples_per_side": 8,
+    "hough_outer_evidence_sector_half_angle_deg": 32.0,
+    "hough_outer_evidence_radial_offset_px": 3.0,
+    "hough_outer_evidence_radial_band_samples": 2,
+    "hough_outer_evidence_radial_band_step_px": 2.0,
+    "hough_outer_evidence_min_contrast": 6.0
+  }
+}

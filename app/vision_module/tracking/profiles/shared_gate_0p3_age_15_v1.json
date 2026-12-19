@@ -1,0 +1,10 @@
+{
+  "schema_version": "vision-tracking-profile-v1",
+  "profile_id": "shared_gate_0p3_age_15_v1",
+  "profile_kind": "tracking",
+  "values": {
+    "gate_line_ratio": 0.3,
+    "track_max_age": 15,
+    "policy": "shared_counting_pipeline_current"
+  }
+}

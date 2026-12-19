@@ -1,0 +1,18 @@
+{
+  "schema_version": "vision-parameter-profile-v1",
+  "profile_id": "canny_sobel_ellipse.default.current_v1",
+  "profile_kind": "parameter",
+  "values": {
+    "blur_ksize": 5,
+    "canny_high": 150,
+    "canny_low": 50,
+    "edge_mode": "canny",
+    "fit_ellipse_min_points": 5,
+    "min_area": 300,
+    "morph_close_iter": 1,
+    "process_scale": 1,
+    "sobel_ksize": 3,
+    "use_channel_mask": true,
+    "use_clahe": true
+  }
+}

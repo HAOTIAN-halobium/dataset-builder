@@ -1,0 +1,16 @@
+{
+  "schema_version": "vision-parameter-profile-v1",
+  "profile_id": "hough_circle.default.current_v1",
+  "profile_kind": "parameter",
+  "values": {
+    "blur_ksize": 5,
+    "dp": 1.2,
+    "max_radius_px": 100,
+    "min_dist_ratio": 0.8,
+    "min_radius_px": 5,
+    "param1": 100,
+    "param2": 30,
+    "process_scale": 1,
+    "use_clahe": true
+  }
+}

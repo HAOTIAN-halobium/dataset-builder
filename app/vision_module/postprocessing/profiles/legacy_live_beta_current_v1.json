@@ -1,0 +1,22 @@
+{
+  "schema_version": "vision-filter-profile-v1",
+  "profile_id": "legacy_live_beta_current_v1",
+  "profile_kind": "filter",
+  "values": {
+    "policy_variant": "live_beta",
+    "min_solidity": 0.45,
+    "min_extent": 0.45,
+    "min_minor_ratio": 0.15,
+    "uncalibrated_min_minor_px": 10.0,
+    "uncalibrated_max_minor_px": 500.0,
+    "elongated_aspect_threshold": 1.2,
+    "sphere_max_minor_ratio": 1.05,
+    "plug_min_minor_ratio": 0.96,
+    "plug_max_minor_ratio": 1.05,
+    "plug_min_solidity": 0.90,
+    "parallel_tolerance_deg": 10.0,
+    "max_parallel_frame_ratio": 0.33,
+    "sphere_tag_max_aspect": 1.2,
+    "squeezed_tag_max_aspect": 2.0
+  }
+}

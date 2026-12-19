@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Vision Recipe v1",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "recipe_id",
+    "plugin_name",
+    "runtime_mode",
+    "execution_mode",
+    "manifest",
+    "parameter_profile",
+    "filter_profile",
+    "tracking_profile"
+  ],
+  "additionalProperties": false
+}

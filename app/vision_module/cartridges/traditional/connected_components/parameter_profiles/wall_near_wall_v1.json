@@ -1,0 +1,29 @@
+{
+  "schema_version": "vision-parameter-profile-v1",
+  "profile_id": "connected_components.wall_near_wall_v1",
+  "profile_kind": "parameter",
+  "values": {
+    "adaptive_block_size": 11,
+    "adaptive_c": 4,
+    "analysis_roi_enabled": true,
+    "analysis_roi_exit_margin_ratio": 0.01953125,
+    "analysis_roi_junction_exclusion_ratio": 0.33203125,
+    "analysis_roi_profile_name": "fixed_analysis_roi_x20_x684",
+    "blur_ksize": 5,
+    "connectivity": 8,
+    "invert": true,
+    "max_area": 999999,
+    "min_area": 500,
+    "morph_close_iter": 1,
+    "morph_open_iter": 1,
+    "process_scale": 1,
+    "threshold_mode": "adaptive",
+    "use_channel_mask": true,
+    "use_clahe": true,
+    "local_elastic_channel_enabled": true,
+    "local_elastic_extension_ratio": 0.12,
+    "local_elastic_extension_max_px": 32,
+    "local_elastic_min_seed_pixels": 12,
+    "local_elastic_max_span_ratio": 1.75
+  }
+}

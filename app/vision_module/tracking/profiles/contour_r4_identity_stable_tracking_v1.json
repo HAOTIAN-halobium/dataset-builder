@@ -1,0 +1,18 @@
+{
+  "schema_version": "vision-tracking-profile-v1",
+  "profile_id": "contour_r4_identity_stable_tracking_v1",
+  "profile_kind": "tracking",
+  "values": {
+    "gate_line_ratio": 0.3,
+    "track_max_age": 10,
+    "transverse_distance_weight": 15.0,
+    "direction_jitter_ratio": 0.2,
+    "direction_penalty": 5000.0,
+    "dynamic_radius_min_px": 30.0,
+    "association_policy": "axial_monotonic_dp_v1",
+    "diameter_continuity_weight": 1.0,
+    "min_confirmed_upstream_frames": 3,
+    "upstream_margin_ratio": 0.05,
+    "policy": "contour_r4_event_identity_stable_v1"
+  }
+}

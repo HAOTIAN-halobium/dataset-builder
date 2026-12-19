@@ -1,0 +1,14 @@
+{
+  "schema_version": "vision-tracking-profile-v1",
+  "profile_id": "processed_series_l02_c01_tracking_v1",
+  "profile_kind": "tracking",
+  "values": {
+    "gate_line_ratio": 0.3,
+    "track_max_age": 20,
+    "transverse_distance_weight": 10.0,
+    "direction_jitter_ratio": 0.3,
+    "direction_penalty": 5000.0,
+    "dynamic_radius_min_px": 50.0,
+    "policy": "event_safe_pretracking_filter_v1"
+  }
+}

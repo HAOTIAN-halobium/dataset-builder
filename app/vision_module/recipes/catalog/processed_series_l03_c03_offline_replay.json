@@ -1,0 +1,11 @@
+{
+  "schema_version": "vision-recipe-v1",
+  "recipe_id": "processed_series_l03_c03_offline_replay",
+  "plugin_name": "processed_series_l03_c03_offline_replay",
+  "runtime_mode": "offline",
+  "execution_mode": "live_frame_replay",
+  "manifest": "cartridges/traditional/adaptive_otsu_contour/manifest.json",
+  "parameter_profile": "cartridges/traditional/adaptive_otsu_contour/parameter_profiles/processed_series_l03_c03_v1.json",
+  "filter_profile": "postprocessing/profiles/processed_series_l03_c03_guard_v1.json",
+  "tracking_profile": "tracking/profiles/processed_series_l03_c03_tracking_v1.json"
+}
