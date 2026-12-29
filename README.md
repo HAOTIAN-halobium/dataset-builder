@@ -53,6 +53,12 @@ py -3.11 -I -B install.py --check
 
 安装前确认根目录有 Install.cmd、DatasetBuilder.cmd、verify.py 和 verification/reference.json。若缺件，请重新取得完整版本。命令窗口停在要求按键的位置时，先阅读上一行检查结果，再按键返回。使用自选环境时，用该环境的 Python 启动 main.py，快捷脚本使用默认专用环境。
 
+## 许可与引用 · Licence and citation
+
+本仓库的自有代码与文档采用 [MITNC 1.0](LICENSE)。第 2 节列明了被排除的主体及适用范围。另行安装的依赖遵循[各自的许可](THIRD_PARTY_NOTICES.md)。引用时请注明实际使用的版本，见 [CITATION.cff](CITATION.cff)。
+
+Dataset Builder is distributed under [MITNC 1.0](LICENSE). Section 2 excludes specified parties from the licence grant. See [CITATION.cff](CITATION.cff) to cite this version and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for separately installed dependencies.
+
 ## Repository access
 
 [No Claude access requested](CLAUDE.md).

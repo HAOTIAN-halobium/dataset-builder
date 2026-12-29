@@ -6,7 +6,14 @@ authors:
   - family-names: Haotian
     given-names: Ruilin
 version: "0.9.0-alpha.2"
+repository-code: "https://github.com/HAOTIAN-halobium/dataset-builder"
+license-url: "https://github.com/HAOTIAN-halobium/dataset-builder/blob/v0.9.0-alpha.2/LICENSE"
+abstract: >-
+  Dataset Builder is a Windows desktop application for designing pressure
+  sequences, recording simulated droplet measurements and analysing videos
+  offline. This release excludes physical camera and pressure-controller
+  adapters, vendor libraries and experimental data.
 keywords:
   - droplet microfluidics
   - image analysis
-  - pressure control
+  - pressure sequences
