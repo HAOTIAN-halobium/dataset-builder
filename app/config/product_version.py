@@ -6,7 +6,7 @@ from the application release label.
 """
 
 PRODUCT_NAME = "DATASET BUILDER"
-PRODUCT_VERSION = "0.9.0-alpha.1"
+PRODUCT_VERSION = "0.9.0-alpha.2"
 
 
 def get_product_version() -> str:

@@ -1,6 +1,8 @@
 # DATASET BUILDER
 
-版本 v0.9.0-alpha.1 · Windows x64 预发布版
+版本 v0.9.0-alpha.2 · Windows x64 预发布版
+
+[English quick start and recording fields](docs/research-workflow.md) · [压力程序示例](examples/simulation.json) · [贡献指南](CONTRIBUTING.md)
 
 DATASET BUILDER（DB）将图像采集、压力序列、逐帧测量、事件计数与录像回放放在同一桌面应用中。第一次使用可以先录制一段合成视频，再用同一段原始画面练习离线分析。公开版提供模拟输入和传统图像算法。
 
@@ -43,9 +45,9 @@ py -3.11 -I -B install.py --check
 - [项目、模板与迁移](docs/projects.md) · [录像压缩与空间管理](docs/video.md)
 - [模拟扩展接口](docs/extensions.md) · [验证与复算](docs/verification.md)
 - [项目指南及 16 份可复制提示词](project/README.md) · [协作规则](AGENTS.md)
-- [版本记录](CHANGELOG.md) · [第三方组件说明](THIRD_PARTY_NOTICES.md) · [引用草案](CITATION.cff)
+- [版本记录](CHANGELOG.md) · [第三方组件说明](THIRD_PARTY_NOTICES.md) · [软件引用](CITATION.cff)
 
-当前为开发版本。正式署名、许可与分发范围待权利人确认。
+实验使用的开发构建带有实验室设备适配器。本版可用于压力程序设计、模拟和离线分析，不含实验室硬件适配器和厂商软件。示例是缩短时长的模拟程序。
 
 ## 检查交付文件
 

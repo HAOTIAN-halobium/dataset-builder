@@ -12,4 +12,4 @@
 
 需要核对安装来源时，使用专用解释器运行 `-m pip show -f` 并在后面追加包名，检查对应发行包中的许可文件、版权声明及随附组件清单。外置工具应核对实际使用的构建版本和随附文档。
 
-本清单用于定位依赖。发布前仍需核对实际分发内容，包括依赖包内组件、图标、字体和样例的来源及授权，补齐相关声明。项目许可与分发方式待确认。
+源码包提供安装清单及项目图标。Python、系统字体、第三方二进制包和硬件厂商软件由用户另行获取，分别适用其自身许可。可核对 [Python](https://docs.python.org/3/license.html)、[Qt for Python](https://doc.qt.io/qtforpython-6/licenses.html)、[OpenCV Python](https://pypi.org/project/opencv-python/4.11.0.86/)、[NumPy](https://numpy.org/doc/stable/license.html)、[psutil](https://github.com/giampaolo/psutil/blob/master/LICENSE) 和 [FFmpeg](https://ffmpeg.org/legal.html) 的许可与组件说明。

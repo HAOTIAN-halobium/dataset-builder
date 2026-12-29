@@ -1,0 +1,60 @@
+{
+  "draft_version": 1,
+  "title": "Simulation only",
+  "unit": "mbar",
+  "channel_configuration": {
+    "version": 1,
+    "profile_name": "Oil / Water",
+    "channels": [
+      {
+        "channel_id": "oil",
+        "display_name": "Oil",
+        "color": "#e6a24d",
+        "runtime_role": "oil"
+      },
+      {
+        "channel_id": "water",
+        "display_name": "Water",
+        "color": "#55bfe7",
+        "runtime_role": "water"
+      }
+    ]
+  },
+  "basis_pressures_mbar": {
+    "oil": 60,
+    "water": 60
+  },
+  "expected_bounds_mbar": {},
+  "phases": [
+    {
+      "name": "Baseline",
+      "targets_mbar": {
+        "oil": 60,
+        "water": 60
+      },
+      "completion_policy": "fixed_duration",
+      "duration_sec": 10,
+      "purpose": "basis_wait",
+      "video": {
+        "raw": false,
+        "ui": false
+      },
+      "requires_operator_confirmation": true
+    },
+    {
+      "name": "Observation",
+      "targets_mbar": {
+        "oil": 80,
+        "water": 65
+      },
+      "completion_policy": "fixed_duration",
+      "duration_sec": 15,
+      "purpose": "measurement",
+      "video": {
+        "raw": false,
+        "ui": false
+      },
+      "requires_operator_confirmation": true
+    }
+  ]
+}

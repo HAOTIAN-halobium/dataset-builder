@@ -1,5 +1,12 @@
 cff-version: 1.2.0
-message: "引用草案。署名暂缺，确认作者后再生成正式引文。"
-title: "DATASET BUILDER"
+message: "Please cite the specific release of Dataset Builder used in your work."
+title: "Dataset Builder"
 type: software
-version: "0.9.0-alpha.1"
+authors:
+  - family-names: Haotian
+    given-names: Ruilin
+version: "0.9.0-alpha.2"
+keywords:
+  - droplet microfluidics
+  - image analysis
+  - pressure control
