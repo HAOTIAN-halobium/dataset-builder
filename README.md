@@ -52,3 +52,7 @@ py -3.11 -I -B install.py --check
 ## 检查交付文件
 
 安装前确认根目录有 Install.cmd、DatasetBuilder.cmd、verify.py 和 verification/reference.json。若缺件，请重新取得完整版本。命令窗口停在要求按键的位置时，先阅读上一行检查结果，再按键返回。使用自选环境时，用该环境的 Python 启动 main.py，快捷脚本使用默认专用环境。
+
+## Repository access
+
+[No Claude access requested](CLAUDE.md).

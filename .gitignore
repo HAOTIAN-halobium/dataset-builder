@@ -51,3 +51,27 @@ env-public-py311/
 *.safetensors
 *.zip
 *.7z
+
+# Never stage local hardware packages or their bindings.
+*[Ss][Dd][Kk]*/
+Fluigent/
+[Dd]itect*/
+/adapters/
+ditect_usb3_native.py
+*.dll
+*.lib
+*.exe
+*.msi
+*.sys
+*.inf
+*.so
+*.so.*
+*.dylib
+*.pyd
+*.h
+*.hpp
+*.tar
+*.gz
+*.rar
+.claude/settings.local.json
+camera_settings.json
